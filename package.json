@@ -1,0 +1,19 @@
+{
+    "name": "DappToken02 Sale",
+    "version": "1.0.0",
+    "description": "DappToken02 Sale for Udemy Course",
+    "main": "truffle-config.js",
+    "directories": {
+        "test": "test"
+    },
+    "scripts": {
+        "dev": "lite-server"
+    },
+    "author": "Yug Buha",
+    "license": "ISC",
+    "devDependencies": {
+        "@truffle/hdwallet-provider": "^2.1.15",
+        "dotenv": "^17.2.3",
+        "lite-server": "^2.3.0"
+    }
+}
